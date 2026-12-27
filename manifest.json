@@ -1,0 +1,10 @@
+{
+  "name": "Landscape Master Suite v8.5 Pro",
+  "short_name": "Landscape v8.5",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#15803d",
+  "lang": "ar",
+  "dir": "rtl"
+}
